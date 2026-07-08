@@ -1,0 +1,23 @@
+# vscode
+.vscode 
+
+# Intellij
+*.iml
+.idea
+
+# npm
+node_modules
+
+# Don't include the compiled main.js file in the repo.
+# They should be uploaded to GitHub releases instead.
+main.js
+
+# Exclude sourcemaps
+*.map
+
+# obsidian — plugin data holds the API key and note-derived cards; never commit
+data.json
+**/data.json
+
+# Exclude macOS Finder (System Explorer) View States
+.DS_Store

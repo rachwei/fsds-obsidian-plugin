@@ -1,0 +1,9 @@
+{
+	"id": "recall",
+	"name": "Recall",
+	"version": "0.1.0",
+	"minAppVersion": "1.7.2",
+	"description": "Spaced repetition for your notes, powered by FSRS-6. Bold a term to turn it into a review card; optional Claude-generated questions.",
+	"author": "rachaelwei",
+	"isDesktopOnly": false
+}
